@@ -1,9 +1,13 @@
 <Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/SupportTriage/SupportTriage.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/Tantrum/Tantrum.csproj" />
     <Project Path="src/Tantrum.Testing/Tantrum.Testing.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/SupportTriage.Tests/SupportTriage.Tests.csproj" />
     <Project Path="tests/Tantrum.Tests/Tantrum.Tests.csproj" />
   </Folder>
 </Solution>
