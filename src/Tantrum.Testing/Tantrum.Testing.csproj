@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <TargetFramework></TargetFramework>
+    <PackageId>Tantrum.Testing</PackageId>
+    <Description>Test helpers for Tantrum: an offline FakeChatClient, ChaosScenario and assertions such as "retried with backoff" and "fell back to the secondary client". Works with any test framework.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <RootNamespace>Tantrum.Testing</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Tantrum\Tantrum.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

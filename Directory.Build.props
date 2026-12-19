@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Authors>Anıl Düz</Authors>
+    <Copyright>Copyright (c) 2026 Anıl Düz</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/Anilduz/Tantrum</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/Anilduz/Tantrum</PackageProjectUrl>
+    <PackageTags>chaos-engineering;fault-injection;llm;ai;ichatclient;microsoft-extensions-ai;testing;resilience</PackageTags>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Tantrum/Tantrum.csproj" />
+    <Project Path="src/Tantrum.Testing/Tantrum.Testing.csproj" />
+  </Folder>
+</Solution>
