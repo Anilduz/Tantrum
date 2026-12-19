@@ -76,7 +76,8 @@ public sealed class ChaosScenario
     {
         ArgumentNullException.ThrowIfNull(action);
         T? result = default;
-        await RunAsync(async () => result = await action().ConfigureAwait(false)).ConfigureAwait(false);
+        Func<Task> run = async () => result = await action().ConfigureAwait(false);
+        await RunAsync(run).ConfigureAwait(false);
         return result;
     }
 
@@ -144,7 +145,7 @@ public sealed class ChaosScenario
             }
 
             var gap = Gap(calls[i], calls[i + 1]);
-            if (gap + TimerSlack < floor || gap <= TimeSpan.Zero)
+            if (gap < floor)
             {
                 Fail($"Call #{calls[i + 1].CallNumber}{Describe(client)} started {gap.TotalMilliseconds:0.#} ms after call #{calls[i].CallNumber} failed; expected a backoff of at least {floor.TotalMilliseconds:0.#} ms.");
             }
