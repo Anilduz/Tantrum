@@ -82,7 +82,7 @@ public abstract class ChaosTrigger
     {
         public override bool ShouldFire(int callNumber, Random random) => callNumber % n == 0;
 
-        public override string ToString() => $"every {n}th";
+        public override string ToString() => $"every {n} calls";
     }
 
     private sealed class WindowTrigger(int from, int? to, ChaosTrigger inner) : ChaosTrigger
